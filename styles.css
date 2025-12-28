@@ -1,0 +1,909 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header {
+  width: 100%;
+  height: 10vh;
+  background-color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 1rem 2rem;
+
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0 20px;
+    li {
+      list-style: none;
+      a {
+        text-decoration: none;
+        color: black;
+        font-size: 1rem;
+        font-family: "Open Sans", sans-serif;
+        transition: color 0.3s ease;
+
+        &:hover {
+          color: #efbc24;
+        }
+      }
+    }
+  }
+}
+
+#section1 {
+  width: 100%;
+  height: 90vh;
+  background-color: #efbc24;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    .left {
+      width: 50%;
+      height: 100%;
+      background-image: url(./materials/young-man-min.png);
+      background-size: cover;
+      background-position: center;
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+    .right {
+      width: 50%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 2rem;
+      h5 {
+        font-weight: 300;
+        font-family: "Open Sans", sans-serif;
+        text-transform: uppercase;
+      }
+      h1 {
+        font-size: 2rem;
+        font-family: "Open Sans", sans-serif;
+      }
+      p {
+        font-size: 1rem;
+        font-family: "Open Sans", sans-serif;
+        line-height: 1.5rem;
+      }
+      button {
+        width: 150px;
+        height: 40px;
+        background-color: #343659;
+        border: none;
+        border-radius: 20px;
+        color: white;
+        font-size: 1rem;
+        font-family: "Open Sans", sans-serif;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+          background-color: #595d83;
+        }
+      }
+    }
+  }
+}
+
+#section2 {
+  width: 100%;
+
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+  .container {
+    width: 65%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    .upper {
+      width: 100%;
+      height: 20%;
+      display: flex;
+      gap: 1rem;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 1rem;
+      h1 {
+        font-family: "Open Sans", sans-serif;
+      }
+      p {
+        font-family: "Open Sans", sans-serif;
+        text-align: center;
+      }
+    }
+    .lower {
+      width: 100%;
+      height: 80%;
+      background-color: lightgray;
+      display: flex;
+      flex-wrap: wrap;
+      .card {
+        width: 50%;
+        height: 33.33%;
+        background-color: #efbc24;
+      }
+      .left_img {
+        height: auto;
+        background-image: url(./materials/fgfg.jpg);
+        background-size: cover;
+        background-position: center;
+      }
+      .son_text {
+        display: flex;
+        flex-direction: column;
+        padding: 2rem;
+        gap: 1rem;
+        h1 {
+          font-size: 1.5rem;
+          font-weight: 700;
+          font-family: "Open Sans", sans-serif;
+        }
+        p {
+          font-family: "Open Sans", sans-serif;
+          padding: 4px;
+          font-weight: normal;
+          font-size: 16px;
+        }
+        button {
+          width: 150px;
+          height: 40px;
+          background-color: #343659;
+          border: 1px solid black;
+          border-radius: 20px;
+          color: white;
+          font-size: 1rem;
+          font-family: "Open Sans", sans-serif;
+          cursor: pointer;
+          transition: background-color 0.3s ease;
+
+          &:hover {
+            background-color: white;
+            color: black !important;
+            border: none;
+          }
+        }
+      }
+      .img_4 {
+        height: auto;
+        background-image: url(./materials/yu.jpg);
+        background-size: cover;
+        background-position: center;
+      }
+      .img_5 {
+        height: auto;
+        background-image: url(./materials/89.jpg);
+        background-size: cover;
+        background-position: center;
+      }
+    }
+  }
+}
+#section3 {
+  width: 100%;
+  height: 85vh;
+  background-color: #343659;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .container {
+    width: 65%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    padding-top: 4rem;
+    .upper {
+      width: 100%;
+      height: 30%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      h1 {
+        color: white;
+        font-family: "Open Sans", sans-serif;
+      }
+      p {
+        color: white;
+        font-family: "Open Sans", sans-serif;
+        text-align: center;
+      }
+      button {
+        width: 150px;
+        height: 40px;
+        background-color: #343659;
+        border: 1px solid black;
+        border-radius: 20px;
+        color: white;
+        font-size: 1rem;
+        font-family: "Open Sans", sans-serif;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+          background-color: white;
+          color: black !important;
+          border: none;
+        }
+      }
+      .button2:hover {
+        background-color: #343659 !important;
+        color: white !important;
+        border: 1px solid white !important;
+      }
+    }
+  }
+}
+
+#section4 {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  .container {
+    width: 65%;
+    height: 100%;
+    position: absolute;
+    top: -30%;
+
+    .upper {
+      width: 65%;
+      height: 80%;
+      display: flex;
+      background-image: url(./materials/ddd.jpg);
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      .main_text {
+        
+        width: 70%;
+        background-color: white;
+        position: absolute;
+        top: 10%;
+        right: -35%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 1rem;
+        gap: 1rem;
+
+        h1 {
+
+          font-family: "Open Sans", sans-serif;
+        }
+        p {
+          font-family: "Open Sans", sans-serif;
+        }
+        button {
+          width: 150px;
+          height: 40px;
+          background-color: #343659;
+
+          border-radius: 20px;
+          color: white;
+          font-family: "Open Sans", sans-serif;
+          cursor: pointer;
+          transition: background-color 0.3s ease;
+
+          &:hover {
+            background-color: #efbc24;
+            color: black !important;
+            border: none;
+          }
+        }
+      }
+    }
+    .lower {
+      width: 100%;
+      height: 40%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+       
+      .card_absolute {
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        padding: 1rem;
+
+        .circle {
+          width: 80px;
+          height: 80px;
+          border-radius: 50%;
+          background-color: #efbc24;
+          position: relative;
+
+          img {
+            width: 70px;
+            height: 70px;
+            position: absolute;
+            top: 35%;
+            left: -2rem;
+          }
+        }
+        h3 {
+          font-family: "Open Sans", sans-serif;
+          margin-top: 30px;
+          font-size: 20px;
+          color: #555;
+          letter-spacing: 1px;
+          text-transform: uppercase;
+          font-weight: 600;
+        }
+        p {
+          font-family: "Open Sans", sans-serif;
+          font-style: italic;
+          line-height: 1.25 rem;
+          color: #555;
+          font-size: 15px;
+          text-align: center;
+          margin-top: 1rem;
+        }
+      }
+    }
+  }
+}
+#section5 {
+     
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  .container {
+    width: 65%;
+    height: 100%;
+    display: flex;
+    gap: 1rem;
+     
+    .left {
+      width: 50%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+        gap: 1rem;
+      .radius {
+        width: 90%;
+        height: 200px;
+        background-color: #efbc24;
+        border-radius: 0px 0px 50px 50px;
+        h1 {
+          font-weight: 700;
+          color: black;
+          font-family: "Open Sans", sans-serif;
+        }
+        p {
+          font-family: "Open Sans", sans-serif;
+          font-style: italic;
+          line-height: 1.25 rem;
+          color: #555;
+          font-size: 15px;
+          text-align: center;
+          left: 0;
+          
+        }
+        div {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          padding: 2rem;
+         
+        }
+      }
+      p{
+        font-weight: 400;
+        color: black;
+        font-family: "Open Sans", sans-serif;
+      }
+    }
+     button {
+          width: 150px;
+          height: 40px;
+          background-color: #343659;
+
+          border-radius: 20px;
+          color: white;
+          font-family: "Open Sans", sans-serif;
+          cursor: pointer;
+          transition: background-color 0.3s ease;
+
+          &:hover {
+            background-color: #efbc24;
+            color: black !important;
+            border: none;
+          }
+        }
+      }
+
+    .right_2 {
+      width: 50%;
+
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      .son {
+        h1 {
+          font-weight: 700;
+          color: black;
+          font-family: "Open Sans", sans-serif;
+        }
+        p {
+          font-weight: 400;
+          color: black;
+          font-family: "Open Sans", sans-serif;
+        }
+      }
+      .yellow {
+        width: 50%;
+        border-radius: 50%;
+
+        img {
+          width: 100%;
+          height: 100%;
+          border-radius: 50%;
+        }
+      }
+    }
+  }
+
+  #section6 {
+  width: 100%;
+  background-color: #efbc24;
+  display: flex;
+  justify-content: end;
+  margin-top: 2rem;
+ 
+
+  .container {
+    width: 82.5%;
+    display: flex;
+    .left_text {
+      width: 50%;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 2rem;
+      margin-bottom: 2rem;
+      h6 {
+        font-size: 18px;
+        font-weight: 100;
+        font-family: "Open Sans", sans-serif;
+        color: black;
+      }
+      h2 {
+        font-size: 2rem;
+        font-weight: 700;
+        font-family: "Open Sans", sans-serif;
+        color: black;
+      }
+      p {
+        font-size: 20px;
+        font-family: "Open Sans", sans-serif;
+        color: black;
+      }
+      button {
+        background-color: #34365a;
+        color: white;
+        border-radius: 1rem;
+        padding: 1rem;
+        border: 0;
+        width: 200px;
+      }
+      button:hover {
+        background-color: rgb(237, 115, 7) !important;
+        cursor: pointer;
+        color: black;
+      }
+    }
+  
+
+    .right_img {
+      width: 50%;
+      height: 100%;
+      padding: 1rem;
+      img {
+        width: 100%;
+      }
+    }
+  }
+}
+
+
+#section7 {
+  width: 85%;
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  margin-top: 4rem;
+
+  .container {
+    width: 65%;
+    height: 100%;
+    display: flex;
+     
+     
+
+    .left {
+      width: 50%;
+      height: 100%;
+
+      .upper {
+        width: 100%;
+        height: 60%;
+        background-image: url(./materials/7.jpg);
+        background-size: cover;
+        background-position: center;
+
+        .overlay {
+          width: 100%;
+          height: 100%;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          background-color: rgba(0, 0, 0, 0.301);
+          position: relative;
+          h1 {
+            color: white;
+             
+          }
+           
+        }
+      }
+      .lower {
+        width: 100%;
+        height: 40%;
+        display: flex;
+        .left {
+          width: 50%;
+          height: 100%;
+          background-image: url(./materials/asd.jpg);
+          background-size: cover;
+          background-position: center;
+          
+        }
+        .right {
+          width: 50%;
+          height: 100%;
+          background-color:#efbc24 ;
+          padding: 1rem;
+          
+          display: flex;
+          gap: 1rem;
+          flex-direction: column;
+           
+          h3{
+            font-weight: 700;
+            color: black;
+            font-family: "Open Sans", sans-serif;
+          }
+          p{
+             
+           font-family: "Open Sans", sans-serif;
+          font-style: italic;
+          line-height: 1.25 rem;
+          color: #2a2727;
+          font-size: 15px;
+          left: 0;
+          }
+          img{
+            width: 20px;
+            height: 20px;
+          }
+        }
+      }
+    }
+    .right {
+      width: 50%;
+      height: 100%;
+
+      .upper {
+        width: 100%;
+        height: 50%;
+        background-color:#34365a;
+        display: flex;
+        gap: 1rem;
+        flex-direction: column;
+        justify-content: center;
+        padding: 1rem;
+        h3{
+            color: white;
+            font-family: "Open Sans", sans-serif;
+            
+        }
+        p{
+            color: white;
+            font-family: "Open Sans", sans-serif;
+             
+        }
+       button {
+          width: 150px;
+          height: 40px;
+          background-color: #343659;
+
+          border-radius: 20px;
+          color: white;
+          font-family: "Open Sans", sans-serif;
+          cursor: pointer;
+          transition: background-color 0.3s ease;
+
+          &:hover {
+            background-color: white;
+            color: black !important;
+            border: none;
+          }
+        }
+        
+      }
+      .lower {
+        width: 100%;
+        height: 50%;
+        background-image: url(./materials/esg.jpg);
+        background-size: cover;
+        background-position: center;
+      }
+    }
+  }
+}
+#section8{
+  width: 100%;
+  height: 100vh;
+ 
+  background-image:url(./materials/manager-woman-leading-4-min\ \(1\).jpg) ;
+  background-size: cover;
+  background-position: center;
+   margin-top: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-top: 7rem;
+   main{
+     
+    width: 40%;
+    height: 45%;
+     
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: -25%;
+    padding: 1rem;
+    gap: 1rem;
+     h1{
+        font-weight: 700;
+        color: black;
+        font-family: "Open Sans", sans-serif;
+     }
+     p{
+        font-weight: 400;
+        color: black;
+        font-family: "Open Sans", sans-serif;
+        text-align: center
+     }
+        button {
+            width: 150px;
+            height: 40px;
+            background-color: #343659;
+    
+            border-radius: 20px;
+            color: white;
+            font-family: "Open Sans", sans-serif;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+    
+            &:hover {
+                background-color: white !important;
+                color: black !important;
+                border: none;
+            }
+        }
+   
+  };
+}
+
+#section9{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #34365a;
+      
+   
+    .container{
+        width: 65%;
+        height: 100%;
+         position: absolute;
+         top: 30%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        h3{ 
+            height: 5%;
+            color: white;
+            font-family: "Open Sans", sans-serif;
+            font-size: 2rem;
+        }
+        .me{
+            width: 90%;
+            height: 30%;
+            position: relative;
+            .cards{
+                position: absolute;
+                bottom: -45%;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            .card{
+                border: 1px solid white;
+                width: 23%;
+                background-color: white;
+                padding: 1rem;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 1rem;
+                
+                 h4{
+                    font-family: "Open Sans", sans-serif;
+                    font-size: 1rem;
+                    text-transform: uppercase;
+                    color: #555;
+                 }
+                 h1{
+                    font-family: "Open Sans", sans-serif;
+                     font-size: 2rem;
+                    font-weight: 900;
+                    color: #efbc24;
+                 }
+            }
+        }
+        }
+        
+        .absoult_2{
+            width: 100%;
+            height: 65%;
+            background-image: url(./materials/fgfg.jpg);
+            background-size: cover;
+            background-position: center;
+        }
+        
+    }
+}
+
+
+#section10{
+    width: 100%;
+    height: 100vh;
+    background-color: #343659;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10rem;
+    .container{
+        width: 65%;
+        height: 100%;
+        display: flex;
+        gap: 2rem;
+        justify-content: center;
+        align-items: center;
+        div{
+            width: 33.33%;
+             h1{
+                font-family: "Open Sans", sans-serif;
+                color: white;
+                font-size: 2rem;
+                margin-bottom: 1rem;
+             }
+             h2{
+                font-family: "Open Sans", sans-serif;
+                color: white;
+                font-size: 1.5rem;
+                margin-bottom: 1rem;
+             }
+             h4{
+                font-family: "Open Sans", sans-serif;
+                color: white;
+                 margin-bottom: 1rem;
+             }
+             h5{
+                font-family: "Open Sans", sans-serif;
+                color: white;
+                 font-weight: 300;
+                margin-bottom: 1rem;
+             }
+             p{
+                font-family: "Open Sans", sans-serif;
+                color: rgb(189, 180, 180);
+                font-weight: 200;
+                font-style: italic;
+                margin-bottom: 1rem;
+                
+             }
+             li{
+                font-family: "Open Sans", sans-serif;
+                color: white;
+                list-style: none;
+                margin-bottom: 0.5rem;
+             }
+
+           
+             
+        }
+          .form{
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+                
+                input{
+                width: 80%;
+                border: none;
+                padding: 0.5rem;
+                display: flex;
+                flex-direction: column;
+                 
+                }
+                button {
+            width: 100%;
+            height: 40px;
+            background-color: #efbc24;
+            border-radius: 20px;
+            color: black;
+            font-family: "Open Sans", sans-serif;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+    
+            &:hover {
+                background-color: #595d83;
+                color: white !important;
+                border: none;
+            }
+            }
+             }
+
+             .social_media{
+                display: flex;
+                gap: 1rem;
+                img{
+                    width: 30px;
+                    height: 30px;
+                    cursor: pointer;
+                     
+                }
+             }
+    }
+}
+ 
